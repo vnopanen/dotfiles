@@ -77,6 +77,7 @@ alias tarx="tar --one-top-level --blocking-factor=2048 --checkpoint=1 --checkpoi
 alias rsyncf="rsync -L --checksum --progress -ii"
 alias y="yazi"
 alias rga="rg -. --no-ignore"
+alias sgdu='sudo env TERM=xterm-256color gdu'
 
 if [ -f "$HOME/.bash_aliases_extra" ]; then
   . "$HOME/.bash_aliases_extra"
